@@ -1,0 +1,111 @@
+# 🏆 HackerRank Solutions
+
+[![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
+
+A collection of my HackerRank problem solutions implemented in **8 different programming languages**.
+
+## 🗣️ Languages
+
+| Language | Extension |
+|----------|-----------|
+| ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) | `.c` |
+| ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) | `.cpp` |
+| ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) | `.go` |
+| ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | `.js` |
+| ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) | `.php` |
+| ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | `.py` |
+| ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white) | `.r` |
+| ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) | `.rs` |
+
+## 📁 Repository Structure
+
+```
+├── Algoritms/
+│   └── Warmup/
+│       ├── 1_simple_array_sum/
+│       │   ├── 1.c
+│       │   ├── 1.cpp
+│       │   ├── 1.go
+│       │   ├── 1.js
+│       │   ├── 1.php
+│       │   ├── 1.py
+│       │   ├── 1.r
+│       │   └── 1.rs
+│       ├── 2_a_very_big_sum/
+│       │   ├── 2.c
+│       │   ├── 2.cpp
+│       │   ├── 2.go
+│       │   ├── 2.js
+│       │   ├── 2.php
+│       │   ├── 2.py
+│       │   ├── 2.r
+│       │   └── 2.rs
+│       └── ...
+└── README.md
+```
+
+## ✅ Problem Solutions
+
+### Algoritms - Warmup
+
+| # | Problem | Difficulty | C | C++ | Go | JS | PHP | Python | R | Rust |
+|---|---------|------------|---|-----|----|----|-----|--------|---|------|
+| 1 | [Simple Array Sum](https://www.hackerrank.com/challenges/simple-array-sum) | Easy | [✔](Algoritms/Warmup/1_simple_array_sum/1.c) | [✔](Algoritms/Warmup/1_simple_array_sum/1.cpp) | [✔](Algoritms/Warmup/1_simple_array_sum/1.go) | [✔](Algoritms/Warmup/1_simple_array_sum/1.js) | [✔](Algoritms/Warmup/1_simple_array_sum/1.php) | [✔](Algoritms/Warmup/1_simple_array_sum/1.py) | [✔](Algoritms/Warmup/1_simple_array_sum/1.r) | [✔](Algoritms/Warmup/1_simple_array_sum/1.rs) |
+| 2 | [A Very Big Sum](https://www.hackerrank.com/challenges/a-very-big-sum) | Easy | [✔](Algoritms/Warmup/2_a_very_big_sum/2.c) | [✔](Algoritms/Warmup/2_a_very_big_sum/2.cpp) | [✔](Algoritms/Warmup/2_a_very_big_sum/2.go) | [✔](Algoritms/Warmup/2_a_very_big_sum/2.js) | [✔](Algoritms/Warmup/2_a_very_big_sum/2.php) | [✔](Algoritms/Warmup/2_a_very_big_sum/2.py) | [✔](Algoritms/Warmup/2_a_very_big_sum/2.r) | [✔](Algoritms/Warmup/2_a_very_big_sum/2.rs) |
+
+## 🚀 How to Run
+
+```bash
+# C
+gcc 1.c -o solution && ./solution
+
+# C++
+g++ 1.cpp -o solution && ./solution
+
+# Go
+go run 1.go
+
+# JavaScript (Node.js)
+node 1.js
+
+# PHP
+php 1.php
+
+# Python
+python 1.py
+
+# R
+Rscript 1.r
+
+# Rust
+rustc 1.rs -o solution && ./solution
+```
+
+## 📊 Progress
+
+| Domain | Solved |
+|--------|--------|
+| Algoritms / Warmup | 2 |
+
+## 🤝 Contributing
+
+Contributions are welcome! If you have a better solution or want to add solutions in other languages:
+
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/new-solution`)
+3. Commit your changes (`git commit -m 'Add solution for problem X in language Y'`)
+4. Push to the branch (`git push origin feature/new-solution`)
+5. Open a Pull Request
+
+## 📝 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## ⭐ Show Your Support
+
+Give a ⭐ if this project helped you!
+
+---
+
+**Happy Coding!** 💻
