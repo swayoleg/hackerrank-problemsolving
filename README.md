@@ -54,13 +54,18 @@ A collection of my HackerRank problem solutions implemented in **8 different pro
 | 1 | [Simple Array Sum](https://www.hackerrank.com/challenges/simple-array-sum) | Easy | [✔](Algoritms/Warmup/1_simple_array_sum/1.c) | [✔](Algoritms/Warmup/1_simple_array_sum/1.cpp) | [✔](Algoritms/Warmup/1_simple_array_sum/1.go) | [✔](Algoritms/Warmup/1_simple_array_sum/1.js) | [✔](Algoritms/Warmup/1_simple_array_sum/1.php) | [✔](Algoritms/Warmup/1_simple_array_sum/1.py) | [✔](Algoritms/Warmup/1_simple_array_sum/1.r) | [✔](Algoritms/Warmup/1_simple_array_sum/1.rs) |
 | 2 | [A Very Big Sum](https://www.hackerrank.com/challenges/a-very-big-sum) | Easy | [✔](Algoritms/Warmup/2_a_very_big_sum/2.c) | [✔](Algoritms/Warmup/2_a_very_big_sum/2.cpp) | [✔](Algoritms/Warmup/2_a_very_big_sum/2.go) | [✔](Algoritms/Warmup/2_a_very_big_sum/2.js) | [✔](Algoritms/Warmup/2_a_very_big_sum/2.php) | [✔](Algoritms/Warmup/2_a_very_big_sum/2.py) | [✔](Algoritms/Warmup/2_a_very_big_sum/2.r) | [✔](Algoritms/Warmup/2_a_very_big_sum/2.rs) |
 | 3 | [Diagonal Difference](https://www.hackerrank.com/challenges/diagonal-difference) | Easy | [✔](Algoritms/Warmup/3_diagonal_difference/3.c) | [✔](Algoritms/Warmup/3_diagonal_difference/3.cpp) | [✔](Algoritms/Warmup/3_diagonal_difference/3.go) | [✔](Algoritms/Warmup/3_diagonal_difference/3.js) | [✔](Algoritms/Warmup/3_diagonal_difference/3.php) | [✔](Algoritms/Warmup/3_diagonal_difference/3.py) | [✔](Algoritms/Warmup/3_diagonal_difference/3.r) | [✔](Algoritms/Warmup/3_diagonal_difference/3.rs) |
+| 4 | [Plus Minus](https://www.hackerrank.com/challenges/plus-minus) | Easy | [✔](Algoritms/Warmup/4_plus_minus/4.c) | [✔](Algoritms/Warmup/4_plus_minus/4.cpp) | [✔](Algoritms/Warmup/4_plus_minus/4.go) | [✔](Algoritms/Warmup/4_plus_minus/4.js) | [✔](Algoritms/Warmup/4_plus_minus/4.php) | [✔](Algoritms/Warmup/4_plus_minus/4.py) | [✔](Algoritms/Warmup/4_plus_minus/4.r) | [✔](Algoritms/Warmup/4_plus_minus/4.rs) |
 
 
 ## 📊 Progress
 
 | Domain | Solved |
 |--------|--------|
-| Algoritms / Warmup | 3 |
+| Algoritms / Warmup | 4 |
+
+## 📚 Resources
+
+- [Multi-language Syntax Reference](multilangSyntax.md)
 
 ## 🤝 Contributing
 
