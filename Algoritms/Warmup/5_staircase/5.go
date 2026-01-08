@@ -1,0 +1,61 @@
+package main
+
+import (
+    "bufio"
+    "fmt"
+    "io"
+    "os"
+    "strconv"
+    "strings"
+)
+
+/*
+ * Complete the 'staircase' function below.
+ *
+ * The function accepts INTEGER n as parameter.
+ */
+
+func staircase(n int32) {
+    // Write your code here
+    
+    
+    for i  := n; i > int32(0); i-- {
+        spaces := int32(i -1);
+        blocks := int32(n -spaces);
+         for j  := int32(0); j < spaces; j++ {
+            fmt.Print(" ");
+         }
+          for z  := int32(0); z < blocks; z++ {
+            fmt.Print("#");
+         }
+         if (i > 1) {
+             fmt.Print("\n");
+         }
+        
+    }
+}
+
+func main() {
+    reader := bufio.NewReaderSize(os.Stdin, 16 * 1024 * 1024)
+
+    nTemp, err := strconv.ParseInt(strings.TrimSpace(readLine(reader)), 10, 64)
+    checkError(err)
+    n := int32(nTemp)
+
+    staircase(n)
+}
+
+func readLine(reader *bufio.Reader) string {
+    str, _, err := reader.ReadLine()
+    if err == io.EOF {
+        return ""
+    }
+
+    return strings.TrimRight(string(str), "\r\n")
+}
+
+func checkError(err error) {
+    if err != nil {
+        panic(err)
+    }
+}

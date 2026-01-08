@@ -96,6 +96,23 @@ Declaring `[0, 0, 0]` in all 8 languages:
 - **Go**: `_` ignores the index since `range` returns both index and value
 - **JavaScript**: use `of` not `in` (`in` gives you keys/indices)
 - **C**: has no direct iteration — must use index-based loops
+- **Rust**: Ranges in rust only go forward so use .rev()
+
+## Rust Range
+
+| Pattern | Code | Output |
+|---------|------|--------|
+| Up (exclusive) | `0..5` | 0, 1, 2, 3, 4 |
+| Up (inclusive) | `0..=5` | 0, 1, 2, 3, 4, 5 |
+| Down | `(0..5).rev()` | 4, 3, 2, 1, 0 |
+| Down (inclusive) | `(1..=n).rev()` | n, n-1, ..., 1 |
+
+> **Note:** Rust ranges **only go forward**. Use `.rev()` to reverse.
+```rust
+for i in (0..n).rev() {
+    // n-1, n-2, ..., 0
+}
+```
 
 ### JavaScript in vs of
 
